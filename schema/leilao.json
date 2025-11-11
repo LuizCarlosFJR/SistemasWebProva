@@ -1,0 +1,8 @@
+{
+  "produto_id": "P001",
+  "nome_produto": "Artefato Raro",
+  "lance_atual": 100.0,
+  "vencedor_atual": "Nenhum",
+  "leilao_finalizado": false,
+  "lances_recebidos": []
+}
